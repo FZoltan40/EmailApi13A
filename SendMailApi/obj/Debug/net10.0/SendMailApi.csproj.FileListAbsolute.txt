@@ -35,3 +35,4 @@ C:\Users\zoli\Desktop\2026_2027\13ACsop1\WebApi\SendMailApi\SendMailApi\obj\Debu
 C:\Users\zoli\Desktop\2026_2027\13ACsop1\WebApi\SendMailApi\SendMailApi\obj\Debug\net10.0\SendMailApi.pdb
 C:\Users\zoli\Desktop\2026_2027\13ACsop1\WebApi\SendMailApi\SendMailApi\obj\Debug\net10.0\SendMailApi.genruntimeconfig.cache
 C:\Users\zoli\Desktop\2026_2027\13ACsop1\WebApi\SendMailApi\SendMailApi\obj\Debug\net10.0\ref\SendMailApi.dll
+C:\Users\zoli\Desktop\2026_2027\13ACsop1\WebApi\SendMailApi\SendMailApi\obj\Debug\net10.0\SendMailApi.sourcelink.json
