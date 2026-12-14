@@ -2,7 +2,7 @@
   {
     "ContainingType": "SendMailApi.Controllers.SendMailController",
     "Method": "SendMail",
-    "RelativePath": "mail",
+    "RelativePath": "mail/send",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,

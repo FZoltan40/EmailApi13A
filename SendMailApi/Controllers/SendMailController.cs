@@ -17,10 +17,26 @@ namespace SendMailApi.Controllers
         }
 
         [HttpPost("send")]
-        public IActionResult SendMail(SendMailDto sendMailDto)
+        public async Task<IActionResult> SendMail(SendMailDto sendMailDto)
         {
-            send.SendMail(sendMailDto);
-            return StatusCode(201,new {message = "Sikeres küldés"});
+            try
+            {
+                var sendMail = await send.SendMail(sendMailDto);
+                var saveMail = await send.SaveEmail (sendMailDto);
+
+
+                if (saveMail is null || sendMail is null)
+                {
+                    return StatusCode(404, new { sendMail, saveMail });
+                }
+                return StatusCode(201, new { sendMail, saveMail });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(400, new { ex.Message});
+            }
+          
+         
         }
     }
 }

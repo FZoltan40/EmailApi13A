@@ -1,5 +1,7 @@
 
+using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+using SendMailApi.Models;
 using SendMailApi.Services;
 using SendMailApi.Services.Interfaces;
 
@@ -11,6 +13,10 @@ namespace SendMailApi
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            builder.Services.AddDbContext<SendMailContext>(options =>
+            {
+                options.UseMySQL(builder.Configuration.GetConnectionString("Mysql")!);
+            });
 
             builder.Services.AddScoped<ISend,Send>();
 

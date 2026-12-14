@@ -13,7 +13,7 @@
     }
   ],
   "paths": {
-    "/mail": {
+    "/mail/send": {
       "post": {
         "tags": [
           "SendMail"
