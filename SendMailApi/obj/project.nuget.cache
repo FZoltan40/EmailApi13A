@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "e8PZeVvhxAg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zoli\\Desktop\\2026_2027\\13ACsop1\\WebApi\\SendMailApi\\SendMailApi\\SendMailApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zoli\\.nuget\\packages\\mailkit\\5.1.0\\mailkit.5.1.0.nupkg.sha512",
+    "C:\\Users\\zoli\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\zoli\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512",
+    "C:\\Users\\zoli\\.nuget\\packages\\mimekit.core\\5.1.0\\mimekit.core.5.1.0.nupkg.sha512",
+    "C:\\Users\\zoli\\.nuget\\packages\\scalar.aspnetcore\\3.5.0\\scalar.aspnetcore.3.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
