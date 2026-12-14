@@ -16,7 +16,7 @@ namespace SendMailApi.Controllers
             this.send = send;
         }
 
-        [HttpPost]
+        [HttpPost("send")]
         public IActionResult SendMail(SendMailDto sendMailDto)
         {
             send.SendMail(sendMailDto);
